@@ -1,0 +1,78 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7F0"/>
+      <stop offset="0.48" stop-color="#FFE7DD"/>
+      <stop offset="1" stop-color="#FFEFC5"/>
+    </linearGradient>
+    <linearGradient id="red" x1="770" y1="58" x2="1552" y2="518" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EF3F2D"/>
+      <stop offset="1" stop-color="#B80F18"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#3B2118" flood-opacity="0.22"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#D8A335" opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="520" rx="30" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="520" rx="30" fill="url(#dots)" opacity="0.55"/>
+
+  <path d="M864 -45C1020 34 1118 126 1160 231C1199 329 1183 430 1134 558H1600V0H864Z" fill="url(#red)"/>
+  <path d="M1238 70C1358 98 1462 174 1528 284" stroke="#FFFFFF" stroke-width="3" opacity="0.55"/>
+  <path d="M1210 113C1328 142 1416 205 1486 314" stroke="#FFFFFF" stroke-width="2" opacity="0.36"/>
+
+  <g transform="translate(78 70)">
+    <rect width="134" height="134" rx="67" fill="#171514"/>
+    <text x="67" y="91" text-anchor="middle" font-family="Georgia, serif" font-size="78" font-weight="700" fill="#FBFAF7">S</text>
+    <circle cx="106" cy="31" r="10" fill="#E95D45"/>
+  </g>
+
+  <g transform="translate(245 78)">
+    <text font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="10" fill="#6F6962">FREELANCE</text>
+    <text y="78" font-family="Georgia, serif" font-size="104" font-weight="700" fill="#171514">SHAINDAVI C</text>
+    <text y="133" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="900" fill="#E95D45">PASSIONATE GRAPHIC DESIGNER</text>
+    <text y="190" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="600" fill="#6F6962">Brand posters • Product ads • Social media creatives • Digital campaigns</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="246" y="342" width="470" height="82" rx="18" fill="#171514"/>
+    <text x="294" y="394" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">shineexpos@gmail.com</text>
+    <circle cx="662" cy="383" r="20" fill="#E95D45"/>
+    <path d="M652 383H672M664 375L672 383L664 391" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(828 92)" filter="url(#shadow)">
+    <rect x="0" y="0" width="248" height="178" rx="18" fill="#FFFFFF" transform="rotate(-8 0 0)"/>
+    <rect x="26" y="25" width="196" height="126" rx="12" fill="#FFE7DD" transform="rotate(-8 26 25)"/>
+    <path d="M68 103L108 68L151 112L178 86L213 132" stroke="#E95D45" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-8 68 103)"/>
+    <circle cx="178" cy="58" r="14" fill="#D8A335" transform="rotate(-8 178 58)"/>
+  </g>
+
+  <g transform="translate(1074 118)" filter="url(#shadow)">
+    <rect width="262" height="178" rx="18" fill="#171514"/>
+    <rect x="26" y="28" width="118" height="12" rx="6" fill="#E95D45"/>
+    <rect x="26" y="62" width="204" height="12" rx="6" fill="#FBFAF7" opacity="0.86"/>
+    <rect x="26" y="92" width="172" height="12" rx="6" fill="#FBFAF7" opacity="0.56"/>
+    <rect x="26" y="122" width="90" height="12" rx="6" fill="#D8A335"/>
+    <circle cx="205" cy="128" r="34" fill="#2557C7"/>
+  </g>
+
+  <g transform="translate(932 331)">
+    <rect width="126" height="54" rx="27" fill="#FFFFFF"/>
+    <text x="63" y="36" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="900" fill="#171514">CANVA</text>
+  </g>
+  <g transform="translate(1082 331)">
+    <rect width="156" height="54" rx="27" fill="#FFFFFF"/>
+    <text x="78" y="36" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="900" fill="#171514">PHOTOSHOP</text>
+  </g>
+  <g transform="translate(1262 331)">
+    <rect width="118" height="54" rx="27" fill="#FFFFFF"/>
+    <text x="59" y="36" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="900" fill="#171514">FIGMA</text>
+  </g>
+
+  <path d="M84 466C200 442 342 445 458 468" stroke="#E95D45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M100 486C214 463 338 467 436 488" stroke="#D8A335" stroke-width="4" stroke-linecap="round"/>
+</svg>

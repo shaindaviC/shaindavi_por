@@ -1,0 +1,6 @@
+{
+  "id": "shaindavi-portfolio-installer",
+  "name": "Shaindavi Portfolio",
+  "modes": ["canvas"],
+  "icon": "/icon.svg"
+}
